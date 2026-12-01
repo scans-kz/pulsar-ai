@@ -27,3 +27,4 @@
   .section-hero{padding-top:108px;min-height:calc(412px + 100vw)}
   .section-hero__img-wrap,.hero-img-wrap{transform:translateY(32px)}
 }
+picture{display:contents}
