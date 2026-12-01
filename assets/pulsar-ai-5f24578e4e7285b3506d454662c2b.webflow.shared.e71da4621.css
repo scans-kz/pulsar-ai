@@ -2134,7 +2134,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Manrope;
-  src: url("6a9108107d1c08d838fe1f76_Manrope-Light.ttf") format("truetype");
+  src: url("6a9108107d1c08d838fe1f76_Manrope-Light.woff2") format("woff2"), url("6a9108107d1c08d838fe1f76_Manrope-Light.ttf") format("truetype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -2142,7 +2142,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Manrope;
-  src: url("6a9108107d1c08d838fe1f75_Manrope-Medium.ttf") format("truetype");
+  src: url("6a9108107d1c08d838fe1f75_Manrope-Medium.woff2") format("woff2"), url("6a9108107d1c08d838fe1f75_Manrope-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2150,7 +2150,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Interdisplay;
-  src: url("6a9108107d1c08d838fe1f89_InterDisplay-SemiBold.ttf") format("truetype");
+  src: url("6a9108107d1c08d838fe1f89_InterDisplay-SemiBold.woff2") format("woff2"), url("6a9108107d1c08d838fe1f89_InterDisplay-SemiBold.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -2158,7 +2158,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Interdisplay;
-  src: url("6a9108107d1c08d838fe1f8a_InterDisplay-Medium.ttf") format("truetype");
+  src: url("6a9108107d1c08d838fe1f8a_InterDisplay-Medium.woff2") format("woff2"), url("6a9108107d1c08d838fe1f8a_InterDisplay-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2166,7 +2166,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Interdisplay;
-  src: url("6aa006db0d4ad74483978e96_InterDisplay-BoldItalic.ttf") format("truetype");
+  src: url("6aa006db0d4ad74483978e96_InterDisplay-BoldItalic.woff2") format("woff2"), url("6aa006db0d4ad74483978e96_InterDisplay-BoldItalic.ttf") format("truetype");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -2174,7 +2174,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Inter;
-  src: url("6a9108107d1c08d838fe1f88_Inter-SemiBold.otf") format("opentype");
+  src: url("6a9108107d1c08d838fe1f88_Inter-SemiBold.woff2") format("woff2"), url("6a9108107d1c08d838fe1f88_Inter-SemiBold.otf") format("opentype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -2182,7 +2182,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Inter;
-  src: url("6a9108107d1c08d838fe1f86_Inter-Medium.otf") format("opentype");
+  src: url("6a9108107d1c08d838fe1f86_Inter-Medium.woff2") format("woff2"), url("6a9108107d1c08d838fe1f86_Inter-Medium.otf") format("opentype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2190,7 +2190,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Inter;
-  src: url("6a9108107d1c08d838fe1f87_Inter-Regular.otf") format("opentype");
+  src: url("6a9108107d1c08d838fe1f87_Inter-Regular.woff2") format("woff2"), url("6a9108107d1c08d838fe1f87_Inter-Regular.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -2198,7 +2198,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Inter Beta;
-  src: url("6a9108107d1c08d838fe1f85_Inter-LightItalic-BETA.otf") format("opentype");
+  src: url("6a9108107d1c08d838fe1f85_Inter-LightItalic-BETA.woff2") format("woff2"), url("6a9108107d1c08d838fe1f85_Inter-LightItalic-BETA.otf") format("opentype");
   font-weight: 300;
   font-style: italic;
   font-display: swap;
